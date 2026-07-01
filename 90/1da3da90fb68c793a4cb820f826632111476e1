@@ -1,0 +1,19 @@
+README.md
+  s_552ead2f20c3bd::t_1aa134744912e2 80-81,115-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "901da3da90fb68c793a4cb820f826632111476e1",
+  "prompts": {},
+  "sessions": {
+    "s_552ead2f20c3bd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "134a301a-96f0-4d73-aa46-040a7aa054f9",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Ivan Murzak <Ivan.D.Murzak@gmail.com>"
+    }
+  }
+}
